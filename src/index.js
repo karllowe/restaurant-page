@@ -1,4 +1,4 @@
 import "./styles.css";
-import foodImage from "./images/food.jpg"
+import {loadPage} from "./page-load.js";
 
-console.log("test!")
+loadPage();
