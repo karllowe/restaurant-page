@@ -1,4 +1,4 @@
 import "./styles.css";
-import {loadPage} from "./page-load.js";
+import {loadHome} from "./load-home.js";
 
-loadPage();
+loadHome();

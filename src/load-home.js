@@ -1,6 +1,6 @@
 import foodImage from "./images/food.jpg";
 
-const loadPage = (function loadPage(){
+const loadHome = (function loadHome(){
     const content = document.querySelector("#content");
 
     // build the hero section
@@ -35,4 +35,4 @@ const loadPage = (function loadPage(){
     content.appendChild(paraDiv)
 });
 
-export { loadPage }
+export { loadHome }
