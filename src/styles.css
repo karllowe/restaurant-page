@@ -1,14 +1,24 @@
+:root{
+    --header-height: 40px;
+}
+
 body {
     width: 100vw;
     height: 100vh;
+    padding: 0 0 0 0;
+    margin: 0 0 0 0;
 }
 
+header {
+    height: var(--header-height);
+    margin: 0 0 0 0;
+}
 
 #hero {
     display: block;
     position: relative;
     padding: 0 0 0 0;
-    height: 100vh;
+    height: calc(100vh - var(--header-height));
     width: 100vw;
 
 }
@@ -30,7 +40,7 @@ body {
     flex-direction: column;
     position: absolute;
     top: 50%;
-    transform: translate(0, -calc(var(--height)/2));
+    transform: translate(0, calc(-var(--height)/2));
     color: white;
     background-color: lightgray;
     margin: 0 0 0 0;
