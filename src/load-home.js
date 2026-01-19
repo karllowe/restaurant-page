@@ -2,6 +2,7 @@ import foodImage from "./images/food.jpg";
 
 const loadHome = (function loadHome(){
     const content = document.querySelector("#content");
+    content.textContent = "";
 
     // build the hero section
     const heroDiv = document.createElement("div");

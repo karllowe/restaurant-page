@@ -1,5 +1,6 @@
 const loadMenu = (function loadMenu() {
     const content = document.querySelector("#content");
+    content.textContent = "";
 
     const menuDiv = document.createElement("div");
     menuDiv.classList.add("menuDiv");
